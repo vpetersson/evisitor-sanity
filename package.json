@@ -22,7 +22,7 @@
     "@tailwindcss/cli": "^4.3.5",
     "@types/bun": "^1.4.5",
     "happy-dom": "^21.0.4",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
